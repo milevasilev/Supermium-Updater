@@ -22,7 +22,7 @@ A small native Windows app (no .NET needed) that updates the
 - Updates in place and keeps your profile (history, cookies, logins, bookmarks)
 - Asks for administrator rights, because installed copies live in Program Files
 
-Tested on Windows XP SP1 (the updater itself; Supermium may need a newer service pack).
+Tested on Windows XP SP1 (the updater itself).
 
 ## Download
 
