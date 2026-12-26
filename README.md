@@ -19,10 +19,10 @@ A small native Windows app (no .NET needed) that updates the
 - Detects whether your copy is 32-bit or 64-bit and downloads the matching build
 - Downloads only from the official releases at `github.com/win32ss/supermium` over HTTPS (TLS 1.2),
   and checks the SHA-256 before installing anything
-- Updates in place and keeps your profile (history, cookies, logins, bookmarks)
+- Updates in place and keeps your profile untouched (history, cookies, logins, bookmarks)
 - Asks for administrator rights, because installed copies live in Program Files
 
-Tested on Windows XP SP1 (the updater itself).
+Tested on Windows XP (the updater itself).
 
 ## Download
 
