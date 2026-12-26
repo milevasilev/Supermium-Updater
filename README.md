@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="128" height="128" alt="supermium-updater-icon" src="https://github.com/user-attachments/assets/4127f562-24db-4150-9710-cc8a5b863145" />
+  <img width="256" height="256" alt="icon-supermium-updater" src="https://github.com/user-attachments/assets/d22abb47-a1fa-4723-bcbf-127908d03d6c" />
 </p>
 
 <h1 align="center">Supermium Updater</h1>
