@@ -1,5 +1,6 @@
 # Supermium Updater
-<img width="256" height="256" alt="app" src="https://github.com/user-attachments/assets/e1f48b67-aca4-429d-8230-5539aee683c0" />
+<div align="center">
+<img width="256" height="256" alt="app"/>
 
 <h1 align="center">Supermium Updater</h1>
 <p align="center"><b>One-click updates for Supermium</b></p>
