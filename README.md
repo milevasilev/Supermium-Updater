@@ -1,9 +1,10 @@
 # Supermium Updater
+<img width="256" height="256" alt="app" src="https://github.com/user-attachments/assets/e1f48b67-aca4-429d-8230-5539aee683c0" />
 
-> **Unofficial project.** This is not made by or affiliated with the Supermium developers.
-> If an official Supermium updater is released, this project will be taken down.
+<h1 align="center">Supermium Updater</h1>
+<p align="center"><b>One-click updates for Supermium</b></p>
 
-A small native Windows app (runs on **Windows XP and newer**, no .NET needed) that updates the
+A small native Windows app (no .NET needed) that updates the
 [Supermium](https://github.com/win32ss/supermium) browser.
 
 ## What it does
